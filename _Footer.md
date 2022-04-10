@@ -1,0 +1,1 @@
+[telugu](https://www.wordproject.org/bibles/tel/index.htm)
